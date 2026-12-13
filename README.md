@@ -1,6 +1,8 @@
 # India Email and DNS Security Scanner
 
-Weekly, read-only measurement of email and DNS security settings for Indian government, university, bank and public-sector domains.
+A Python tool that checks whether Indian government, university, bank and public-sector domains use the main protections against email spoofing and website impersonation, and records the results every week so changes can be tracked over time.
+
+Criminals can forge emails that appear to come from a bank or a government office, or redirect visitors to fake sites, when a domain lacks certain security settings. These settings are published in public DNS records and on the website's certificate. This scanner reads them with ordinary public queries (no hacking, no probing) and saves one dated row per domain.
 
 ## What it checks (per domain, per scan date)
 MX, SPF, DMARC, MTA-STS, DNSSEC (as validated by 1.1.1.1) and the TLS certificate on port 443.
