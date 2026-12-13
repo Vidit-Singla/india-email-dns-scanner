@@ -1,0 +1,5 @@
+sector,domains,with_mail_servers,dmarc_enforcing_pct,dmarc_none_pct,dmarc_missing_pct,dnssec_signed_pct,tls_ok_pct
+bank,52,40,97.5,0.0,2.5,44.2,80.8
+government,93,72,93.1,4.2,2.8,4.3,78.5
+public_sector,50,39,69.2,7.7,23.1,20.0,68.0
+university,109,107,44.9,33.6,21.5,1.9,87.2

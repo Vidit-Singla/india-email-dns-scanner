@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+*.pyc
+rejected.csv
+domains_seed.csv
